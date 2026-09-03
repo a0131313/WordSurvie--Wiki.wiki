@@ -6,7 +6,7 @@ Bienvenue sur ce serveur Minecraft !!
 
 Pour pouvoir accéder à la WordSurvie, certaines informations sont indispensables :
 - Version : **Java 1.21.1**, **crackés acceptés**;
-- IP : **`weakness-comparing.tun.ply.gg`**     Cette dernière peut se trouver automatiquement changée et peux donc ne pas fonctionner, dans ce cas, prévenez @ag013 sur Discord.
+- IP : **`cynthia-beans.tun.ply.gg`**     Cette dernière peut se trouver automatiquement changée et peut donc ne pas fonctionner, dans ce cas, prévenez @ag013 sur Discord.
 
 En se connectant, un système de compte vous demandera de vous authentifier :
 - Si vous ne vous êtes jamais connecté, il faudra effectuer la commande "**`/register [mot de passe] [mot de passe]`**";
@@ -32,15 +32,25 @@ Certaines fonctionnalités sont ajoutées au serveur afin d'y faciliter le jeu.
 Les voici :
 
 Générales :
-- **achievements** personnalisés;
+- **Achievements** personnalisés;
 - **Power Board** latéral customisé;
-- **Tablist** sur mesure.
+- **Tablist** sur mesure;
+- D'autres éléments encore secrets...
 
 Commandes :
 - **`/discord`** : envoie un lien permettant de rejoindre le serveur Discord;
 - **`/spawn`** : exécute un retour au spawn;
 - **`/login`** et **`/register`** : servent à la connection ( voir "Accès" );
 - **TPR du spawn** : permet de se téléporter aléatoirement dans le monde;
+- **`/sethome [nom]`**, **`/delhome [nom]`** et **`/home [nom]`** : gère et téléporte à ses homes.
+
+## À venir avec la prochaine version
+
+À venir :
+- **Items personnalisés**;
+- **`/warp [nom du warp]`** : fait se téléporter vers le warp indiqué;
+- **Vente** par des PNJ au spawn;
+- **Salle** du **Staff** au spawn, où tout le Staff est représenté.
 
 ## Staff
 
@@ -56,4 +66,4 @@ La **WordSurvie** est ouverte généralement tous les jours en semaine entre 17H
 ##
 
 Le Staff continue de travailler d'arrache-pied afin de continuellement améliorer le serveur. 
-La V1.2 sortira théoriquement dans moins de quelques mois.
+La V1.2 devrait sortir dans moins de quelques mois.
